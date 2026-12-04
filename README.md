@@ -31,6 +31,8 @@
   <a href="https://subratsahu3.github.io" title="Enter Soul Society"><img src="https://img.shields.io/badge/AIZEN-SOUL_SOCIETY-181717?style=for-the-badge&labelColor=000000" alt="Soul Society" /></a>
   <a href="https://github.com/subratsahu3" title="Access Akiba Round Table"><img src="https://img.shields.io/badge/GUILD-LOG_HORIZON-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Guild Log Horizon" /></a>
   <a href="https://pypi.org/project/speclab-spectrum-analyzer/" title="Explore 10 Billion % Science on PyPI"><img src="https://img.shields.io/badge/SCIENCE-10_BILLION_%25-00FF66?style=for-the-badge" alt="10 Billion Percent Science" /></a>
+  <a href="https://www.linkedin.com/in/subratsahu3" title="Connect with Subrat Sahu on LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-Subrat_Sahu-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Subrat Sahu" /></a>
+  <a href="https://subratsahu3.github.io/Subrat_Sahu_Resume.pdf" title="View Subrat Sahu ATS Resume (PDF)"><img src="https://img.shields.io/badge/Resume-ATS_PDF-00F0FF?style=for-the-badge" alt="Subrat Sahu Resume PDF" /></a>
 </p>
 
 <br/>
