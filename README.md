@@ -95,6 +95,36 @@
 
 ---
 
+<div align="center">
+
+> *"Admiration is the emotion furthest from understanding." — Sōsuke Aizen*
+
+<!-- SEPARATE ANIMATED AIZEN COMMAND PANEL (CLICKABLE PORTAL) -->
+<a href="https://subratsahu3.github.io/#aizen-nexus" title="Open Interactive Aizen Sovereign Command Deck on Live Portfolio">
+  <img src="./assets/cards/aizen_command_panel.svg" alt="Aizen Sovereign Command Panel — Repositories, Projects, About Me, Links" width="100%"/>
+</a>
+
+<br/><br/>
+
+<!-- QUICK RESPONSIVE COMMAND DECK LINKS -->
+<p align="center">
+  <a href="https://github.com/subratsahu3?tab=repositories" title="Browse All Repositories"><img src="https://img.shields.io/badge/Repositories-27%2B_Open_Source-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
+  <a href="https://subratsahu3.github.io/#projects" title="View Featured Projects Deck"><img src="https://img.shields.io/badge/Projects-PyPI_SpecLab_%26_AI-0284c7?style=for-the-badge&logo=pypi&logoColor=white" alt="Projects"/></a>
+  <a href="#-about-me-the-awakened-mastermind" title="Jump to Sovereign Bio"><img src="https://img.shields.io/badge/About_Me-Class_S_Dossier-6d28d9?style=for-the-badge&logo=aboutdotme&logoColor=white" alt="About Me"/></a>
+  <a href="https://subratsahu3.github.io/#clearance-ledger" title="Inspect Links, Clearance ID &amp; Network Ledger"><img src="https://img.shields.io/badge/View_Clearance_ID-%26_Network_Ledger-dc2626?style=for-the-badge&logo=shield&logoColor=white" alt="View Clearance ID &amp; Network Ledger"/></a>
+</p>
+
+<br/>
+
+<!-- DUAL-FLAME CYBER BANNER: VIEW CLEARANCE ID & NETWORK LEDGER -->
+<a href="https://subratsahu3.github.io/#clearance-ledger" title="View Clearance ID &amp; Live Network Ledger">
+  <img src="./assets/cards/clearance_ledger.svg" alt="Dual Flame Cyber Banner — View Clearance ID &amp; Network Ledger" width="100%"/>
+</a>
+
+</div>
+
+---
+
 # 💻 Tech Stack &amp; Science Craft Tree
 
 <div align="center">
