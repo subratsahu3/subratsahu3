@@ -11,10 +11,16 @@
   <a href="https://subratsahu3.github.io/" title="Launch Live Liquid-Glass Portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-LIVE_WORKSTATION-FF4D2A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Subrat Sahu Official Portfolio"/></a>
   <a href="https://subratsahu3.github.io/systems/" title="Explore 10 Systems Lab"><img src="https://img.shields.io/badge/SYSTEMS_LAB-10_ENGINES-05050A?style=for-the-badge&logo=vercel&logoColor=00F0FF" alt="10 Neural Systems Lab"/></a>
   <a href="https://pypi.org/project/speclab-spectrum-analyzer/" title="SpecLab on PyPI"><img src="https://img.shields.io/badge/PyPI-SpecLab_v0.2.0-05050A?style=for-the-badge&logo=pypi&logoColor=00F0FF" alt="SpecLab PyPI"/></a>
+  <a href="https://pypi.org/project/speclab-spectrum-analyzer/" title="SpecLab PyPI Downloads"><img src="https://img.shields.io/pypi/dm/speclab-spectrum-analyzer?style=for-the-badge&label=PyPI_DOWNLOADS&color=00F0FF&logo=python&logoColor=white" alt="PyPI Downloads"/></a>
+  <a href="https://github.com/subratsahu3?tab=followers" title="Follow @subratsahu3 on GitHub"><img src="https://img.shields.io/github/followers/subratsahu3?label=FOLLOW_%40SUBRATSAHU3&style=for-the-badge&logo=github&color=7C3AED" alt="Follow Subrat Sahu"/></a>
+  <a href="https://github.com/subratsahu3?tab=repositories" title="Star Open-Source Repositories"><img src="https://img.shields.io/github/stars/subratsahu3?affiliations=OWNER&label=STAR_REPOS&style=for-the-badge&logo=github&color=F59E0B" alt="GitHub Total Stars"/></a>
   <a href="https://www.linkedin.com/in/subratsahu3" title="Connect with Subrat Sahu on LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-Subrat_Sahu-05050A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn Subrat Sahu"/></a>
   <a href="https://subratsahu3.github.io/Subrat_Sahu_Resume.pdf" title="View Resume (PDF)"><img src="https://img.shields.io/badge/Resume-ATS_PDF-05050A?style=for-the-badge&logo=adobeacrobatreader&logoColor=FF4D2A" alt="Subrat Sahu Resume"/></a>
-  <a href="mailto:subratsahu195@gmail.com" title="Email Subrat Sahu"><img src="https://img.shields.io/badge/Email-Contact-05050A?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email"/></a>
   <a href="https://subratsahu3.github.io/" title="Profile Visits"><img src="https://komarev.com/ghpvc/?username=subratsahu3&color=FF4D2A&style=for-the-badge&label=VIEWS" alt="Profile Views"/></a>
+</p>
+
+<p align="center">
+  <b>⭐ If any of my 50+ AI, Python, or Developer tools helped you, drop a <a href="https://github.com/subratsahu3?tab=repositories">⭐ Star</a> &amp; <a href="https://github.com/subratsahu3">Follow @subratsahu3</a>!</b>
 </p>
 
 <p align="center">
@@ -93,36 +99,30 @@
   </a>
 </div>
 
----
-
-# ⚔️ Sovereign Command Panel &amp; Network Ledger
-
-<div align="center">
-
-> *"Admiration is the emotion furthest from understanding." — Sōsuke Aizen*
-
-<!-- SEPARATE ANIMATED AIZEN COMMAND PANEL (CLICKABLE PORTAL) -->
-<a href="https://subratsahu3.github.io/#aizen-nexus" title="Open Interactive Aizen Sovereign Command Deck on Live Portfolio">
-  <img src="./assets/cards/aizen_command_panel.svg" alt="Aizen Sovereign Command Panel — Repositories, Projects, About Me, Links" width="100%"/>
-</a>
-
-<br/><br/>
-
-<!-- QUICK RESPONSIVE COMMAND DECK LINKS -->
-<p align="center">
-  <a href="https://github.com/subratsahu3?tab=repositories" title="Browse All Repositories"><img src="https://img.shields.io/badge/Repositories-27%2B_Open_Source-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
-  <a href="https://subratsahu3.github.io/#projects" title="View Featured Projects Deck"><img src="https://img.shields.io/badge/Projects-PyPI_SpecLab_%26_AI-0284c7?style=for-the-badge&logo=pypi&logoColor=white" alt="Projects"/></a>
-  <a href="#-about-me-the-awakened-mastermind" title="Jump to Sovereign Bio"><img src="https://img.shields.io/badge/About_Me-Class_S_Dossier-6d28d9?style=for-the-badge&logo=aboutdotme&logoColor=white" alt="About Me"/></a>
-  <a href="https://subratsahu3.github.io/#clearance-ledger" title="Inspect Links, Clearance ID &amp; Network Ledger"><img src="https://img.shields.io/badge/View_Clearance_ID-%26_Network_Ledger-dc2626?style=for-the-badge&logo=shield&logoColor=white" alt="View Clearance ID &amp; Network Ledger"/></a>
-</p>
-
 <br/>
 
-<!-- DUAL-FLAME CYBER BANNER: VIEW CLEARANCE ID & NETWORK LEDGER -->
-<a href="https://subratsahu3.github.io/#clearance-ledger" title="View Clearance ID &amp; Live Network Ledger">
-  <img src="./assets/cards/clearance_ledger.svg" alt="Dual Flame Cyber Banner — View Clearance ID &amp; Network Ledger" width="100%"/>
-</a>
-
+<!-- ANIMATED DUAL-FLAME AIZEN CYBER FRAME GIF (FROM UPLOADED CYBER BANNER + AIZEN GIF) -->
+<div align="center">
+  <a href="https://github.com/subratsahu3?tab=repositories" title="Explore 50+ Open-Source Repositories &amp; Star">
+    <img src="./assets/gifs/aizen_cyber_flame.gif" alt="Sōsuke Aizen Muken Dual-Flame Cyber Animation" width="680"/>
+  </a>
+  <br/><br/>
+  <a href="https://subratsahu3.github.io/#workstation" title="Byakuya Kuchiki — Bankai Senbonzakura Kageyoshi">
+    <img src="./assets/gifs/byakuya_bankai.gif" alt="Bleach Byakuya Bankai Animation" height="162"/>
+  </a>
+  <a href="https://subratsahu3.github.io/#workstation" title="Kakashi Hatake — Shinobi Jutsu Hand Signs">
+    <img src="./assets/gifs/naruto_jutsu.gif" alt="Kakashi Jutsu Hand Signs Animation" height="162"/>
+  </a>
+  <a href="https://subratsahu3.github.io/#workstation" title="Naruto Uzumaki — Rasengan Impact">
+    <img src="./assets/gifs/rasengan.gif" alt="Naruto Rasengan Animation" height="162"/>
+  </a>
+  <br/><br/>
+  <a href="https://github.com/subratsahu3?tab=repositories" title="Continuous Shipping Mode">
+    <img src="./assets/gifs/mario.gif" alt="Pixel Dev Setup Coding Animation" height="210"/>
+  </a>
+  <a href="https://github.com/subratsahu3?tab=repositories" title="Shipping Before Deadline">
+    <img src="./assets/gifs/deadline.gif" alt="Coding Under Deadline Animation" height="210"/>
+  </a>
 </div>
 
 ---
@@ -278,7 +278,7 @@ python -m speclab.gui
 <div align="left">
 
 - [x] **QUEST 1 (S-Rank Alchemist)**: Package and distribute computational Raman/IR analysis toolkit to Python Package Index.
-  - *Result*: [**`speclab-spectrum-analyzer v1.0.4`**](https://pypi.org/project/speclab-spectrum-analyzer/) active with automated baseline correction.
+  - *Result*: [**`speclab-spectrum-analyzer v0.2.0`**](https://pypi.org/project/speclab-spectrum-analyzer/) active with automated baseline correction.
 - [x] **QUEST 2 (The Villain in Mask)**: Establish autonomous multi-agent orchestration runtime with distributed telemetry.
   - *Result*: [**`agentops-platform`**](https://github.com/subratsahu3/agentops-platform) deployed with asynchronous trace logging.
 - [x] **QUEST 3 (Neural Deck Pioneer)**: Build 3D cyber-aesthetic interface with real-time web audio and interactive terminal.
@@ -382,7 +382,36 @@ python -m speclab.gui
 
 <br/><br/>
 
-<a href="https://github.com/subratsahu3?tab=repositories"><b>⚡ → VIEW ALL 16 REPOSITORIES IN THE DATABASE</b></a>
+<a href="https://github.com/subratsahu3?tab=repositories"><b>⚡ → VIEW ALL 50+ REPOSITORIES IN THE DATABASE &amp; DROP A ⭐ STAR</b></a>
+
+</div>
+
+---
+
+## ⭐ Star-Worthy Open-Source Developer &amp; AI Tools
+
+<div align="center">
+
+*Tested in production, zero-fluff engineering across Python, TypeScript, and Scientific Computing. Star any tool that levels up your workflow!*
+
+| Tool / Repository | What It Solves | Quick Link &amp; Install | Live Stars |
+| :--- | :--- | :--- | :---: |
+| [**`SpecLab-Spectrum-Analyzer`**](https://github.com/subratsahu3/SpecLab-Spectrum-Analyzer) | Interactive FTIR &amp; Raman spectroscopy baseline + peak-fitting suite | [`pip install speclab-spectrum-analyzer`](https://pypi.org/project/speclab-spectrum-analyzer/) | [![Stars](https://img.shields.io/github/stars/subratsahu3/SpecLab-Spectrum-Analyzer?style=social)](https://github.com/subratsahu3/SpecLab-Spectrum-Analyzer/stargazers) |
+| [**`agentops-platform`**](https://github.com/subratsahu3/agentops-platform) | Deterministic multi-agent DAG execution with rollback &amp; HITL gates | [Inspect Architecture](https://github.com/subratsahu3/agentops-platform) | [![Stars](https://img.shields.io/github/stars/subratsahu3/agentops-platform?style=social)](https://github.com/subratsahu3/agentops-platform/stargazers) |
+| [**`nano-hnsw`**](https://github.com/subratsahu3/nano-hnsw) | Ultra-compact HNSW approximate nearest-neighbor vector search in Python | [Try `nano-hnsw`](https://github.com/subratsahu3/nano-hnsw) | [![Stars](https://img.shields.io/github/stars/subratsahu3/nano-hnsw?style=social)](https://github.com/subratsahu3/nano-hnsw/stargazers) |
+| [**`ai-slop-lint`**](https://github.com/subratsahu3/ai-slop-lint) | Catch LLM boilerplate &amp; synthetic code smell inside pull requests | [Try `ai-slop-lint`](https://github.com/subratsahu3/ai-slop-lint) | [![Stars](https://img.shields.io/github/stars/subratsahu3/ai-slop-lint?style=social)](https://github.com/subratsahu3/ai-slop-lint/stargazers) |
+| [**`prompt-ci`**](https://github.com/subratsahu3/prompt-ci) | Regression-test LLM prompts &amp; structured outputs inside GitHub Actions | [Try `prompt-ci`](https://github.com/subratsahu3/prompt-ci) | [![Stars](https://img.shields.io/github/stars/subratsahu3/prompt-ci?style=social)](https://github.com/subratsahu3/prompt-ci/stargazers) |
+| [**`lockfile-xray`**](https://github.com/subratsahu3/lockfile-xray) | Deep dependency graph &amp; supply-chain risk inspector with live UI | [Live Demo](https://subratsahu3.github.io/lockfile-xray/) | [![Stars](https://img.shields.io/github/stars/subratsahu3/lockfile-xray?style=social)](https://github.com/subratsahu3/lockfile-xray/stargazers) |
+| [**`sql-whatif-proxy`**](https://github.com/subratsahu3/sql-whatif-proxy) | Dry-run SQL mutations safely before touching production state | [Live Docs](https://subratsahu3.github.io/sql-whatif-proxy/) | [![Stars](https://img.shields.io/github/stars/subratsahu3/sql-whatif-proxy?style=social)](https://github.com/subratsahu3/sql-whatif-proxy/stargazers) |
+| [**`shamir-deadman`**](https://github.com/subratsahu3/shamir-deadman) | Shamir's Secret Sharing cryptographic dead-man's switch vault | [Live Demo](https://subratsahu3.github.io/shamir-deadman/) | [![Stars](https://img.shields.io/github/stars/subratsahu3/shamir-deadman?style=social)](https://github.com/subratsahu3/shamir-deadman/stargazers) |
+| [**`git-seismograph`**](https://github.com/subratsahu3/git-seismograph) | Commit churn tremor &amp; repository bus-factor diagnostic visualizer | [Live Demo](https://subratsahu3.github.io/git-seismograph/) | [![Stars](https://img.shields.io/github/stars/subratsahu3/git-seismograph?style=social)](https://github.com/subratsahu3/git-seismograph/stargazers) |
+| [**`regex-xray` &amp; `dns-oracle`**](https://github.com/subratsahu3/regex-xray) | Interactive regex step-debugger + live DNS propagation inspector | [Live Docs](https://subratsahu3.github.io/regex-xray/) | [![Stars](https://img.shields.io/github/stars/subratsahu3/regex-xray?style=social)](https://github.com/subratsahu3/regex-xray/stargazers) |
+
+<br/>
+
+<a href="https://star-history.com/#subratsahu3/SpecLab-Spectrum-Analyzer&amp;subratsahu3/agentops-platform&amp;subratsahu3/nano-hnsw&amp;subratsahu3/ai-slop-lint&amp;Date" title="View Live Star History">
+  <img src="https://api.star-history.com/svg?repos=subratsahu3/SpecLab-Spectrum-Analyzer,subratsahu3/agentops-platform,subratsahu3/nano-hnsw,subratsahu3/ai-slop-lint&amp;type=Date&amp;theme=dark" alt="Star History Chart" width="760"/>
+</a>
 
 </div>
 
