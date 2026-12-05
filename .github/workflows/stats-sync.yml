@@ -11,7 +11,7 @@ on:
 
 jobs:
   telemetry-sync:
-    name: Sync Database Telemetry & Warm Stats Cache
+    name: Sync Editorial Noir Stats Cache
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repository
@@ -20,8 +20,7 @@ jobs:
       - name: Ping & Warm Stats Endpoints
         run: |
           echo "Syncing stats endpoints for user: ${{ github.repository_owner }}"
-          curl -s -I "https://github-readme-stats-fast.vercel.app/api?username=subratsahu3&show_icons=true&theme=radical&bg_color=080c14&title_color=FFE600&text_color=00F0FF&icon_color=FF0055&border_color=9D4EDD&hide_border=false&border_radius=8&cache_seconds=1800" | head -n 1
-          curl -s -I "https://streak-stats.demolab.com/?user=subratsahu3&theme=radical&background=080C14&border=9D4EDD&stroke=9D4EDD&ring=FF0055&fire=00FF66&currStreakLabel=00F0FF&sideLabels=FFE600&dates=FFFFFF&border_radius=8" | head -n 1
-          curl -s -I "https://github-readme-stats-fast.vercel.app/api/top-langs?username=subratsahu3&layout=compact&theme=radical&bg_color=080c14&title_color=FFE600&text_color=00F0FF&border_color=00F0FF&hide_border=false&border_radius=8&cache_seconds=1800" | head -n 1
-          curl -s -I "https://github-trophies.vercel.app/?username=subratsahu3&theme=radical&no-frame=false&no-bg=false&margin-w=4&row=1&column=7" | head -n 1
-          echo "All endpoints warmed and verified!"
+          curl -s -I "https://github-readme-stats-fast.vercel.app/api?username=subratsahu3&show_icons=true&bg_color=05050a&title_color=ffffff&text_color=cbd5e1&icon_color=ff4d2a&border_color=1e293b&border_radius=12&cache_seconds=1800" | head -n 1
+          curl -s -I "https://streak-stats.demolab.com/?user=subratsahu3&background=05050a&border=1e293b&stroke=1e293b&ring=ff4d2a&fire=00f0ff&currStreakLabel=00f0ff&sideLabels=cbd5e1&dates=94a3b8&currStreakNum=ffffff&sideNums=ffffff&border_radius=12" | head -n 1
+          curl -s -I "https://github-readme-stats-fast.vercel.app/api/top-langs?username=subratsahu3&layout=compact&bg_color=05050a&title_color=ffffff&text_color=cbd5e1&border_color=1e293b&border_radius=12&cache_seconds=1800" | head -n 1
+          echo "All endpoints warmed!"
