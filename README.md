@@ -1,5 +1,8 @@
 <div align="center">
 
+<h1>Subrat Sahu (<a href="https://subratsahu3.github.io/">subratsahu3</a>) — AI Systems Architect &amp; Open-Source Python Developer</h1>
+<p>Creator of <a href="https://pypi.org/project/speclab-spectrum-analyzer/">SpecLab (PyPI)</a>, <strong>AgentOps Engine</strong>, <strong>Sheroe AI</strong>, and <strong>ISOMORPH</strong> · Baliapal, Odisha, India · <a href="https://subratsahu3.github.io/">Official Portfolio</a> · <a href="https://www.linkedin.com/in/subratsahu3">LinkedIn</a> · <a href="https://subratsahu3.github.io/Subrat_Sahu_Resume.pdf">Resume (PDF)</a></p>
+
 <!-- ======================================================== -->
 <!-- APPLE UI GLASSIC TITLE CARD (INTERACTIVE LINK)            -->
 <!-- ======================================================== -->
