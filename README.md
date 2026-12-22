@@ -12,6 +12,7 @@
   <a href="https://subratsahu3.github.io/systems/" title="Explore 10 Systems Lab"><img src="https://img.shields.io/badge/SYSTEMS_LAB-10_ENGINES-05050A?style=for-the-badge&logo=vercel&logoColor=00F0FF" alt="10 Neural Systems Lab"/></a>
   <a href="https://pypi.org/project/speclab-spectrum-analyzer/" title="SpecLab on PyPI"><img src="https://img.shields.io/badge/PyPI-SpecLab_v0.2.0-05050A?style=for-the-badge&logo=pypi&logoColor=00F0FF" alt="SpecLab PyPI"/></a>
   <a href="https://subratsahu3.github.io/papers/" title="Read Frontier Science Research Paper (2026)"><img src="https://img.shields.io/badge/Research_Paper-Preprint_PDF-7c3aed?style=for-the-badge&logo=arxiv&logoColor=white" alt="Research Paper Preprint"/></a>
+  <a href="https://doi.org/10.5281/zenodo.25453598" title="Quantum Mpemba Effect Preprint (DOI: 10.5281/zenodo.25453598)"><img src="https://img.shields.io/badge/Zenodo_Q--Mpemba-10.5281%2Fzenodo.25453598-7c3aed?style=for-the-badge&logo=zenodo&logoColor=white" alt="Zenodo DOI 10.5281/zenodo.25453598"/></a>
   <a href="https://doi.org/10.5281/zenodo.25093272" title="Official Zenodo Record (DOI: 10.5281/zenodo.25093272)"><img src="https://img.shields.io/badge/Zenodo_DOI-10.5281%2Fzenodo.25093272-0284c7?style=for-the-badge&logo=zenodo&logoColor=white" alt="Zenodo DOI 10.5281/zenodo.25093272"/></a>
   <a href="https://orcid.org/0009-0003-4409-1389" title="ORCID Researcher Record: 0009-0003-4409-1389"><img src="https://img.shields.io/badge/ORCID-0009--0003--4409--1389-A6CE39?style=for-the-badge&logo=orcid&logoColor=111111" alt="ORCID 0009-0003-4409-1389"/></a>
   <a href="https://dev.to/subratsahu3" title="Follow Subrat Sahu on DEV Community"><img src="https://img.shields.io/badge/DEV.to-Articles_%40subratsahu3-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV Community Profile"/></a>
@@ -25,7 +26,7 @@
   <a href="#-about-me-the-awakened-mastermind"><code>💫 Mastermind</code></a> •
   <a href="#-tech-stack--science-craft-tree"><code>💻 Tech Stack</code></a> •
   <a href="#-cyber-database--github-telemetry"><code>📊 Cyber Database</code></a> •
-  <a href="#-interactive-query-terminal--database-executor"><code>⚡ Interactive Terminal</code></a> •
+  <a href="#interactive-query-terminal"><code>⚡ Interactive Terminal</code></a> •
   <a href="#-s-rank-guild-raids--artifacts-codebases"><code>⚔️ S-Rank Raids</code></a> •
   <a href="#-comms--guild-channels"><code>🌐 Contact</code></a>
 </p>
@@ -112,7 +113,7 @@
 
 <!-- QUICK RESPONSIVE COMMAND DECK LINKS -->
 <p align="center">
-  <a href="https://github.com/subratsahu3?tab=repositories" title="Browse All Repositories"><img src="https://img.shields.io/badge/Repositories-27%2B_Open_Source-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
+  <a href="https://github.com/subratsahu3?tab=repositories" title="Browse All Repositories"><img src="https://img.shields.io/badge/Repositories-79_Open_Source-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a><!-- REPOS_BADGE -->
   <a href="https://subratsahu3.github.io/#projects" title="View Featured Projects Deck"><img src="https://img.shields.io/badge/Projects-PyPI_SpecLab_%26_AI-0284c7?style=for-the-badge&logo=pypi&logoColor=white" alt="Projects"/></a>
   <a href="#-about-me-the-awakened-mastermind" title="Jump to Sovereign Bio"><img src="https://img.shields.io/badge/About_Me-Class_S_Dossier-6d28d9?style=for-the-badge&logo=aboutdotme&logoColor=white" alt="About Me"/></a>
   <a href="https://subratsahu3.github.io/#clearance-ledger" title="Inspect Links, Clearance ID &amp; Network Ledger"><img src="https://img.shields.io/badge/View_Clearance_ID-%26_Network_Ledger-dc2626?style=for-the-badge&logo=shield&logoColor=white" alt="View Clearance ID &amp; Network Ledger"/></a>
@@ -228,6 +229,7 @@
 <!-- ======================================================== -->
 <!-- INTERACTIVE MODULE 1: CYBER TERMINAL & DATABASE RUNNER    -->
 <!-- ======================================================== -->
+<a name="interactive-query-terminal"></a>
 <div align="center">
 <details>
 <summary><b>⚡ [INTERACTIVE QUERY TERMINAL] Click to expand live query runner &amp; repository explorer</b></summary>
@@ -250,6 +252,9 @@ WHERE status = 'PRODUCTION_READY';
 | [**`subratsahu3.github.io`**](https://github.com/subratsahu3/subratsahu3.github.io) | `HTML5 / Three.js` | ⭐⭐⭐⭐ | [Launch Neural Deck](https://subratsahu3.github.io) | [🌐 GitHub Pages](https://subratsahu3.github.io) |
 | [**`isomorph`**](https://github.com/subratsahu3/isomorph) | `TypeScript` | ⭐⭐⭐ | [Explore Mesh Logic](https://github.com/subratsahu3/isomorph) | [⚡ Distributed Core](https://github.com/subratsahu3/isomorph) |
 | [**`phantasm-mesh`**](https://github.com/subratsahu3/phantasm-mesh) | `Python / C++` | ⭐⭐⭐ | [Inspect P2P Protocols](https://github.com/subratsahu3/phantasm-mesh) | [🕸️ Mesh Topology](https://github.com/subratsahu3/phantasm-mesh) |
+| [**`qmpemba-paper`**](https://github.com/subratsahu3/qmpemba-paper) | `Python / SciPy` | ⭐⭐⭐⭐⭐ | [Read Preprint PDF](https://subratsahu3.github.io/papers/qmpemba/) | [📜 Zenodo DOI](https://doi.org/10.5281/zenodo.25453598) |
+| [**`gibbsswarm-paper`**](https://github.com/subratsahu3/gibbsswarm-paper) | `Python / SciPy` | ⭐⭐⭐⭐⭐ | [Read Preprint PDF](https://subratsahu3.github.io/papers/gibbsswarm/) | [📜 Zenodo Record](https://zenodo.org/records/25294988) |
+| [**`creative-project-rag`**](https://github.com/subratsahu3/creative-project-rag) | `Python (Zero-Deps)` | ⭐⭐⭐⭐ | [Run Hybrid RAG](https://github.com/subratsahu3/creative-project-rag) | [🧠 Local IDE UI](https://github.com/subratsahu3/creative-project-rag) |
 
 <br/>
 
@@ -271,6 +276,7 @@ python -m speclab.gui
 <!-- ======================================================== -->
 <!-- INTERACTIVE MODULE 2: S-RANK QUEST TRACKER                -->
 <!-- ======================================================== -->
+<a name="-interactive-s-rank-quest-tracker"></a>
 <div align="center">
 <details>
 <summary><b>📜 [INTERACTIVE QUEST LOG] Click to expand mission ledger, active directives &amp; deliverables</b></summary>
@@ -280,7 +286,7 @@ python -m speclab.gui
 <div align="left">
 
 - [x] **QUEST 1 (S-Rank Alchemist)**: Package and distribute computational Raman/IR analysis toolkit to Python Package Index.
-  - *Result*: [**`speclab-spectrum-analyzer v1.0.4`**](https://pypi.org/project/speclab-spectrum-analyzer/) active with automated baseline correction.
+  - *Result*: [**`speclab-spectrum-analyzer v0.2.0`**](https://pypi.org/project/speclab-spectrum-analyzer/) active with automated baseline correction.
 - [x] **QUEST 2 (The Villain in Mask)**: Establish autonomous multi-agent orchestration runtime with distributed telemetry.
   - *Result*: [**`agentops-platform`**](https://github.com/subratsahu3/agentops-platform) deployed with asynchronous trace logging.
 - [x] **QUEST 3 (Neural Deck Pioneer)**: Build 3D cyber-aesthetic interface with real-time web audio and interactive terminal.
@@ -384,7 +390,7 @@ python -m speclab.gui
 
 <br/><br/>
 
-<a href="https://github.com/subratsahu3?tab=repositories"><b>⚡ → VIEW ALL 16 REPOSITORIES IN THE DATABASE</b></a>
+<a href="https://github.com/subratsahu3?tab=repositories"><b>⚡ → VIEW ALL 79 REPOSITORIES IN THE DATABASE</b></a><!-- REPOS_FOOTER -->
 
 </div>
 

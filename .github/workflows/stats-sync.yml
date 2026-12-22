@@ -2,25 +2,93 @@ name: Cyber Database & Stats Telemetry Sync
 
 on:
   schedule:
-    # Run daily at 00:00 UTC to warm cache and verify stats telemetry
+    # Run daily at 00:00 UTC to warm cache, validate SVGs/links, and sync live repo count
     - cron: '0 0 * * *'
   workflow_dispatch:
   push:
     branches:
       - main
 
+permissions:
+  contents: write
+
 jobs:
   telemetry-sync:
-    name: Sync Editorial Noir Stats Cache
+    name: Sync Editorial Noir Stats Cache & Verify Profile
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Validate Local Assets & SVG XML Integrity
+        run: |
+          python - <<'PY'
+          import pathlib, re, xml.etree.ElementTree as ET
+          root = pathlib.Path('.')
+          readme = (root / 'README.md').read_text(encoding='utf-8')
+          local_refs = sorted(set(re.findall(r'src="\./([^"]+)"', readme)))
+          missing = [r for r in local_refs if not (root / r).exists()]
+          assert not missing, f"Missing local assets: {missing}"
+          svgs = sorted((root / 'assets' / 'cards').rglob('*.svg'))
+          for s in svgs:
+              ET.parse(s)
+          print(f"Verified {len(local_refs)} local refs and {len(svgs)} valid SVG cards.")
+          PY
+
+      - name: Sync Live Public Repository Count in README
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json, pathlib, re, urllib.request
+          req = urllib.request.Request(
+              "https://api.github.com/users/subratsahu3",
+              headers={"User-Agent": "subratsahu3-profile-sync"},
+          )
+          data = json.loads(urllib.request.urlopen(req, timeout=15).read().decode("utf-8"))
+          count = int(data["public_repos"])
+          readme_path = pathlib.Path("README.md")
+          text = readme_path.read_text(encoding="utf-8")
+          updated = re.sub(
+              r"Repositories-\d+%?2?B?_Open_Source",
+              f"Repositories-{count}_Open_Source",
+              text,
+          )
+          updated = re.sub(
+              r"VIEW ALL \d+ REPOSITORIES IN THE DATABASE",
+              f"VIEW ALL {count} REPOSITORIES IN THE DATABASE",
+              updated,
+          )
+          if updated != text:
+              readme_path.write_text(updated, encoding="utf-8")
+              print(f"Updated README repo count to {count}")
+          else:
+              print(f"README repo count already current ({count})")
+          PY
+
+      - name: Commit Updated Repo Count if Changed
+        run: |
+          if ! git diff --quiet README.md; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "chore: sync live public repository count"
+            git push
+          fi
+
       - name: Ping & Warm Stats Endpoints
         run: |
-          echo "Syncing stats endpoints for user: ${{ github.repository_owner }}"
-          curl -s -I "https://github-readme-stats-fast.vercel.app/api?username=subratsahu3&show_icons=true&bg_color=05050a&title_color=ffffff&text_color=cbd5e1&icon_color=ff4d2a&border_color=1e293b&border_radius=12&cache_seconds=1800" | head -n 1
-          curl -s -I "https://streak-stats.demolab.com/?user=subratsahu3&background=05050a&border=1e293b&stroke=1e293b&ring=ff4d2a&fire=00f0ff&currStreakLabel=00f0ff&sideLabels=cbd5e1&dates=94a3b8&currStreakNum=ffffff&sideNums=ffffff&border_radius=12" | head -n 1
-          curl -s -I "https://github-readme-stats-fast.vercel.app/api/top-langs?username=subratsahu3&layout=compact&bg_color=05050a&title_color=ffffff&text_color=cbd5e1&border_color=1e293b&border_radius=12&cache_seconds=1800" | head -n 1
-          echo "All endpoints warmed!"
+          for url in \
+            "https://github-readme-stats-fast.vercel.app/api?username=subratsahu3&show_icons=true&bg_color=05050a&title_color=ffffff&text_color=cbd5e1&icon_color=ff4d2a&border_color=1e293b&border_radius=12&cache_seconds=1800" \
+            "https://streak-stats.demolab.com/?user=subratsahu3&background=05050a&border=1e293b&stroke=1e293b&ring=ff4d2a&fire=00f0ff&currStreakLabel=00f0ff&sideLabels=cbd5e1&dates=94a3b8&currStreakNum=ffffff&sideNums=ffffff&border_radius=12" \
+            "https://github-readme-stats-fast.vercel.app/api/top-langs?username=subratsahu3&layout=compact&bg_color=05050a&title_color=ffffff&text_color=cbd5e1&border_color=1e293b&border_radius=12&cache_seconds=1800" \
+            "https://github-trophies.vercel.app/?username=subratsahu3&theme=radical&no-frame=false&no-bg=false&margin-w=4&row=1&column=7"; do
+            code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 15 "$url")
+            echo "$code -> $url"
+          done
+          echo "All endpoints checked and warmed!"
