@@ -34,6 +34,46 @@
     <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
   </linearGradient>
 
+  <clipPath id="portraitClip">
+    <rect x="3" y="3" width="194" height="229" rx="6"/>
+  </clipPath>
+
+  <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
+    <stop offset="40%" stop-color="#00f0ff" stop-opacity="0.03"/>
+    <stop offset="100%" stop-color="#9d4edd" stop-opacity="0.12"/>
+  </linearGradient>
+
+  <radialGradient id="aizenOrb" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+    <stop offset="35%" stop-color="#c77dff" stop-opacity="0.85"/>
+    <stop offset="100%" stop-color="#9d4edd" stop-opacity="0"/>
+  </radialGradient>
+
+  <radialGradient id="narutoOrb" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+    <stop offset="40%" stop-color="#ffaa00" stop-opacity="0.85"/>
+    <stop offset="100%" stop-color="#ff5500" stop-opacity="0"/>
+  </radialGradient>
+
+  <radialGradient id="senkuGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#aaffaa" stop-opacity="0.95"/>
+    <stop offset="45%" stop-color="#00ff66" stop-opacity="0.7"/>
+    <stop offset="100%" stop-color="#00ff66" stop-opacity="0"/>
+  </radialGradient>
+
+  <radialGradient id="sasukeGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#e0c3fc" stop-opacity="0.9"/>
+    <stop offset="45%" stop-color="#7b2cbf" stop-opacity="0.7"/>
+    <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+  </radialGradient>
+
+  <radialGradient id="cyanOrb" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+    <stop offset="45%" stop-color="#00f0ff" stop-opacity="0.65"/>
+    <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+  </radialGradient>
+
   <!-- GLOW FILTERS -->
   <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
     <feGaussianBlur stdDeviation="3.5" result="b"/>
@@ -86,7 +126,7 @@
     .antigrav { animation: antigravHover 7.5s ease-in-out infinite; }
     .laser { animation: laserScan 3.5s ease-in-out infinite; }
     .chip { animation: chipPulse 3s ease-in-out infinite; }
-    .ring-rot { transform-origin: 160px 190px; animation: ringSpin 20s linear infinite; }
+    .ring-rot { transform-origin: 100px 92px; animation: ringSpin 20s linear infinite; }
 
     .kanji {
       font-family: 'Hiragino Kaku Gothic Pro', 'Meiryo', 'Noto Sans JP', 'Yu Gothic', sans-serif;
@@ -142,28 +182,175 @@
   </g>
 
   <!-- ======================================================== -->
-  <!-- LEFT: HOLOGRAPHIC BIOMETRIC APERTURE & SCANNER           -->
+  <!-- LEFT: HOLOGRAPHIC BIOMETRIC PROFILE CARD & SCANNER       -->
   <!-- ======================================================== -->
   <g transform="translate(60, 75)">
     <!-- PHOTO FRAME -->
     <rect x="0" y="0" width="200" height="235" rx="8" fill="#070d20" stroke="#00f0ff" stroke-width="1.4" filter="url(#glow)"/>
-    
-    <!-- ROTATING BIOMETRIC CIPHER RING -->
-    <g class="ring-rot" transform="translate(0, 0)">
-      <circle cx="100" cy="105" r="75" fill="none" stroke="#9d4edd" stroke-width="1.4" stroke-dasharray="10 8" opacity="0.6"/>
-      <circle cx="100" cy="105" r="60" fill="none" stroke="#00f0ff" stroke-width="1.2" stroke-dasharray="6 4" opacity="0.75"/>
-      <circle cx="100" cy="105" r="45" fill="none" stroke="#ffe600" stroke-width="1" stroke-dasharray="8 6" opacity="0.8"/>
+
+    <!-- CLIPPED PORTRAIT & BIOMETRIC LAYER -->
+    <g clip-path="url(#portraitClip)">
+      <!-- Subtle portrait backdrop grid -->
+      <path d="M0 40 H200 M0 80 H200 M0 120 H200 M0 160 H200 M40 0 V172 M80 0 V172 M120 0 V172 M160 0 V172" stroke="#00f0ff" stroke-width="0.4" stroke-opacity="0.1"/>
+      <rect x="0" y="0" width="200" height="172" fill="url(#sheenGrad)"/>
+
+      <!-- ROTATING BIOMETRIC CIPHER RING (CENTERED IN PORTRAIT AREA) -->
+      <g class="ring-rot">
+        <circle cx="100" cy="92" r="70" fill="none" stroke="#9d4edd" stroke-width="1.1" stroke-dasharray="10 8" opacity="0.45"/>
+        <circle cx="100" cy="92" r="56" fill="none" stroke="#00f0ff" stroke-width="1.0" stroke-dasharray="6 4" opacity="0.55"/>
+        <circle cx="100" cy="92" r="42" fill="none" stroke="#ffe600" stroke-width="0.8" stroke-dasharray="8 6" opacity="0.55"/>
+      </g>
+
+      <!-- CORNER BRACKETS -->
+      <path d="M12 22 V12 H22 M178 12 H188 V22 M12 154 V164 H22 M178 164 H188 V154" fill="none" stroke="#00f0ff" stroke-width="1.3" opacity="0.75"/>
+
+      <!-- 6 SYNCED HOLOGRAPHIC PROFILE CARDS (24s · 4s EACH) -->
+
+      <!-- CARD 1: AIZEN SŌSUKE [0s - 4s] -->
+      <g class="id-phase" style="animation-delay: 0s;">
+        <circle cx="100" cy="86" r="64" fill="url(#aizenOrb)" opacity="0.42"/>
+        <!-- Sovereign coat silhouette -->
+        <path d="M40 172 C46 130, 70 116, 100 116 C130 116, 154 130, 160 172 Z" fill="#181233" stroke="#c77dff" stroke-width="1.3"/>
+        <path d="M78 118 L100 156 L122 118" fill="none" stroke="#00f0ff" stroke-width="1.1" opacity="0.85"/>
+        <!-- Head & swept hair -->
+        <path d="M75 94 C73 66, 82 48, 100 46 C118 48, 127 66, 125 94 C123 110, 113 118, 100 118 C87 118, 77 110, 75 94 Z" fill="#0d0f24" stroke="#c77dff" stroke-width="1.3"/>
+        <path d="M74 78 Q86 44 108 42 Q122 46 128 72 L120 64 Q106 52 92 66 Z" fill="#1f1740" stroke="#9d4edd" stroke-width="1"/>
+        <!-- Glasses glint -->
+        <rect x="82" y="79" width="14" height="7" rx="1.5" fill="#00f0ff" fill-opacity="0.2" stroke="#00f0ff" stroke-width="1"/>
+        <rect x="104" y="79" width="14" height="7" rx="1.5" fill="#00f0ff" fill-opacity="0.2" stroke="#00f0ff" stroke-width="1"/>
+        <line x1="96" y1="82" x2="104" y2="82" stroke="#00f0ff" stroke-width="1"/>
+        <!-- Hōgyoku core -->
+        <circle cx="100" cy="144" r="7" fill="#c77dff" stroke="#ffffff" stroke-width="1" filter="url(#glow)"/>
+        <text x="16" y="26" class="mono" font-size="8.5" fill="#c77dff" font-weight="700">ID // 005</text>
+        <text x="184" y="26" class="mono" font-size="8.5" fill="#00f0ff" text-anchor="end" font-weight="700">SS+</text>
+        <text x="100" y="164" class="mono" font-size="9" fill="#e0c3fc" text-anchor="middle" font-weight="700" letter-spacing="1.2">AIZEN SŌSUKE</text>
+      </g>
+
+      <!-- CARD 2: SHIROE (LOG HORIZON) [4s - 8s] -->
+      <g class="id-phase" style="animation-delay: 4s;">
+        <circle cx="100" cy="86" r="62" fill="url(#cyanOrb)" opacity="0.32"/>
+        <!-- High collar cloak -->
+        <path d="M38 172 C46 128, 72 114, 100 114 C128 114, 154 128, 162 172 Z" fill="#0d2336" stroke="#00f0ff" stroke-width="1.3"/>
+        <path d="M74 116 L100 138 L126 116 L118 172 H82 Z" fill="#102b40" stroke="#00ff66" stroke-width="0.9" opacity="0.8"/>
+        <!-- Head & messy hair -->
+        <path d="M76 92 C75 68, 84 50, 100 48 C116 50, 125 68, 124 92 C122 108, 113 116, 100 116 C87 116, 78 108, 76 92 Z" fill="#091526" stroke="#00f0ff" stroke-width="1.3"/>
+        <path d="M72 78 L80 48 L95 58 L103 42 L114 58 L126 48 L129 78 L116 66 L100 72 L84 65 Z" fill="#13314d" stroke="#00f0ff" stroke-width="0.9"/>
+        <!-- Signature glowing Villain-in-Glasses -->
+        <rect x="81" y="79" width="16" height="9" rx="2" fill="#ffffff" fill-opacity="0.72" stroke="#00f0ff" stroke-width="1.2" filter="url(#glow)"/>
+        <rect x="103" y="79" width="16" height="9" rx="2" fill="#ffffff" fill-opacity="0.72" stroke="#00f0ff" stroke-width="1.2" filter="url(#glow)"/>
+        <line x1="97" y1="83" x2="103" y2="83" stroke="#00f0ff" stroke-width="1.2"/>
+        <!-- Contract hex seal -->
+        <polygon points="100,132 108,137 108,147 100,152 92,147 92,137" fill="none" stroke="#00ff66" stroke-width="1.2"/>
+        <text x="16" y="26" class="mono" font-size="8.5" fill="#00f0ff" font-weight="700">ID // 001</text>
+        <text x="184" y="26" class="mono" font-size="8.5" fill="#00ff66" text-anchor="end" font-weight="700">LVL 90</text>
+        <text x="100" y="164" class="mono" font-size="9" fill="#00f0ff" text-anchor="middle" font-weight="700" letter-spacing="1.2">SHIROE · AKIBA</text>
+      </g>
+
+      <!-- CARD 3: SENKU ISHIGAMI (DR. STONE) [8s - 12s] -->
+      <g class="id-phase" style="animation-delay: 8s;">
+        <circle cx="100" cy="86" r="62" fill="url(#senkuGlow)" opacity="0.3"/>
+        <!-- Lab tunic -->
+        <path d="M40 172 C46 130, 72 116, 100 116 C128 116, 154 130, 160 172 Z" fill="#172419" stroke="#00ff66" stroke-width="1.3"/>
+        <!-- E = mc² badge -->
+        <ellipse cx="100" cy="138" rx="28" ry="8" fill="none" stroke="#ffe600" stroke-width="0.9" opacity="0.65" transform="rotate(-12 100 138)"/>
+        <text x="100" y="142" class="mono" font-size="11" fill="#ffe600" text-anchor="middle" font-weight="700">E=mc²</text>
+        <!-- Head & iconic leek-spiked hair -->
+        <path d="M77 95 C77 73, 86 60, 100 60 C114 60, 123 73, 123 95 C121 110, 112 118, 100 118 C88 118, 79 110, 77 95 Z" fill="#0f1d14" stroke="#00ff66" stroke-width="1.3"/>
+        <path d="M78 72 L70 40 L88 54 L94 30 L103 52 L114 32 L116 55 L130 42 L122 72 Z" fill="#164226" stroke="#00ff66" stroke-width="1.1"/>
+        <!-- Sharp eyes & stone-revival crack scars -->
+        <circle cx="91" cy="86" r="2.6" fill="#00ff66" filter="url(#glow)"/>
+        <circle cx="109" cy="86" r="2.6" fill="#00ff66" filter="url(#glow)"/>
+        <path d="M90 73 L92 78 M110 73 L108 78" stroke="#00ff66" stroke-width="0.9" opacity="0.75"/>
+        <text x="16" y="26" class="mono" font-size="8.5" fill="#00ff66" font-weight="700">ID // 10B</text>
+        <text x="184" y="26" class="mono" font-size="8.5" fill="#ffe600" text-anchor="end" font-weight="700">10B%</text>
+        <text x="100" y="164" class="mono" font-size="9" fill="#00ff66" text-anchor="middle" font-weight="700" letter-spacing="1.2">SENKU ISHIGAMI</text>
+      </g>
+
+      <!-- CARD 4: NARUTO UZUMAKI [12s - 16s] -->
+      <g class="id-phase" style="animation-delay: 12s;">
+        <circle cx="100" cy="86" r="64" fill="url(#narutoOrb)" opacity="0.38"/>
+        <!-- Hokage cloak / shinobi shoulders -->
+        <path d="M38 172 C46 128, 72 115, 100 115 C128 115, 154 128, 162 172 Z" fill="#2b1708" stroke="#ff7700" stroke-width="1.3"/>
+        <path d="M76 116 L100 132 L124 116" fill="none" stroke="#ffe600" stroke-width="1.5"/>
+        <!-- Rasengan chakra orb -->
+        <circle cx="100" cy="144" r="10" fill="#00f0ff" fill-opacity="0.3" stroke="#00f0ff" stroke-width="1.2" filter="url(#glow)"/>
+        <circle cx="100" cy="144" r="4.5" fill="#ffffff" opacity="0.9"/>
+        <!-- Head & spiky hair -->
+        <path d="M76 92 C76 70, 85 56, 100 56 C115 56, 124 70, 124 92 C122 108, 112 117, 100 117 C88 117, 78 108, 76 92 Z" fill="#1c1108" stroke="#ff7700" stroke-width="1.3"/>
+        <path d="M74 68 L72 48 L88 55 L96 36 L105 53 L118 40 L121 56 L130 50 L125 68 Z" fill="#ff9900" fill-opacity="0.85" stroke="#ffe600" stroke-width="0.9"/>
+        <!-- Konoha Headband -->
+        <rect x="75" y="64" width="50" height="10" rx="2" fill="#1b263b" stroke="#00f0ff" stroke-width="0.8"/>
+        <rect x="90" y="65.5" width="20" height="7" rx="1" fill="#adb5bd"/>
+        <path d="M97 69 C97 67, 102 67, 102 69 C102 71, 98 71, 98 69" fill="none" stroke="#1b263b" stroke-width="0.9"/>
+        <!-- Whisker marks + eyes -->
+        <circle cx="90" cy="86" r="2.5" fill="#00f0ff"/>
+        <circle cx="110" cy="86" r="2.5" fill="#00f0ff"/>
+        <path d="M80 94 H88 M80 98 H88 M112 94 H120 M112 98 H120" stroke="#ff7700" stroke-width="1" opacity="0.9"/>
+        <text x="16" y="26" class="mono" font-size="8.5" fill="#ff7700" font-weight="700">ID // 007</text>
+        <text x="184" y="26" class="mono" font-size="8.5" fill="#ffe600" text-anchor="end" font-weight="700">HOKAGE</text>
+        <text x="100" y="164" class="mono" font-size="9" fill="#ffe600" text-anchor="middle" font-weight="700" letter-spacing="1.2">NARUTO UZUMAKI</text>
+      </g>
+
+      <!-- CARD 5: SASUKE UCHIHA [16s - 20s] -->
+      <g class="id-phase" style="animation-delay: 16s;">
+        <circle cx="100" cy="86" r="64" fill="url(#sasukeGlow)" opacity="0.35"/>
+        <!-- Cloak silhouette -->
+        <path d="M38 172 C46 128, 72 116, 100 116 C128 116, 154 128, 162 172 Z" fill="#101228" stroke="#00f0ff" stroke-width="1.3"/>
+        <!-- Uchiha fan crest -->
+        <circle cx="100" cy="140" r="8" fill="#e63946" stroke="#ffffff" stroke-width="1"/>
+        <path d="M92 140 A8 8 0 0 0 108 140 Z" fill="#ffffff"/>
+        <rect x="98.5" y="147" width="3" height="6" fill="#ffffff"/>
+        <!-- Head & sweeping dark hair -->
+        <path d="M76 92 C75 68, 84 50, 100 48 C116 50, 125 68, 124 92 C122 108, 112 117, 100 117 C88 117, 78 108, 76 92 Z" fill="#090a1a" stroke="#c77dff" stroke-width="1.3"/>
+        <path d="M72 86 L68 58 L86 44 L106 42 L124 52 L132 76 L118 68 L104 78 L98 58 L84 74 Z" fill="#161433" stroke="#00f0ff" stroke-width="0.9"/>
+        <!-- Sharingan & Rinnegan eyes -->
+        <circle cx="90" cy="84" r="4.2" fill="#e63946" stroke="#000000" stroke-width="0.9" filter="url(#glow)"/>
+        <circle cx="90" cy="84" r="1.4" fill="#000000"/>
+        <circle cx="110" cy="84" r="4.2" fill="#c77dff" stroke="#ffffff" stroke-width="0.7" filter="url(#glow)"/>
+        <circle cx="110" cy="84" r="2.2" fill="none" stroke="#1b122e" stroke-width="0.8"/>
+        <!-- Chidori arc -->
+        <path d="M52 108 L64 98 L58 92 L72 84" fill="none" stroke="#00f0ff" stroke-width="1.1" filter="url(#glow)"/>
+        <text x="16" y="26" class="mono" font-size="8.5" fill="#00f0ff" font-weight="700">ID // 002</text>
+        <text x="184" y="26" class="mono" font-size="8.5" fill="#c77dff" text-anchor="end" font-weight="700">SHADOW</text>
+        <text x="100" y="164" class="mono" font-size="9" fill="#00f0ff" text-anchor="middle" font-weight="700" letter-spacing="1.2">SASUKE UCHIHA</text>
+      </g>
+
+      <!-- CARD 6: SUBRAT SAHU (THE OPERATOR) [20s - 24s] -->
+      <g class="id-phase" style="animation-delay: 20s;">
+        <circle cx="100" cy="86" r="64" fill="url(#cyanOrb)" opacity="0.34"/>
+        <!-- Tech hoodie silhouette -->
+        <path d="M36 172 C44 128, 70 114, 100 114 C130 114, 156 128, 164 172 Z" fill="#0d1329" stroke="#ffe600" stroke-width="1.3"/>
+        <path d="M78 116 L100 144 L122 116" fill="none" stroke="#00f0ff" stroke-width="1.1"/>
+        <!-- Hooded head -->
+        <path d="M68 106 C66 64, 78 44, 100 42 C122 44, 134 64, 132 106 C126 116, 114 120, 100 120 C86 120, 74 116, 68 106 Z" fill="#0b1024" stroke="#00f0ff" stroke-width="1.4"/>
+        <!-- Terminal visor -->
+        <rect x="78" y="75" width="44" height="16" rx="4" fill="#060c1f" stroke="#ffe600" stroke-width="1.2" filter="url(#glow)"/>
+        <text x="100" y="87" class="mono" font-size="10.5" fill="#00f0ff" text-anchor="middle" font-weight="700">&gt;_</text>
+        <!-- Neural node crown -->
+        <circle cx="100" cy="144" r="3" fill="#ffe600"/>
+        <circle cx="84" cy="149" r="2" fill="#00f0ff"/>
+        <circle cx="116" cy="149" r="2" fill="#00f0ff"/>
+        <path d="M84 149 L100 144 L116 149" stroke="#00f0ff" stroke-width="0.9" opacity="0.8"/>
+        <text x="16" y="26" class="mono" font-size="8.5" fill="#ffe600" font-weight="700">ID // 003</text>
+        <text x="184" y="26" class="mono" font-size="8.5" fill="#00ff66" text-anchor="end" font-weight="700">S-RANK</text>
+        <text x="100" y="164" class="mono" font-size="9" fill="#ffe600" text-anchor="middle" font-weight="700" letter-spacing="1.0">@SUBRATSAHU3</text>
+      </g>
+
+      <!-- LASER SCANNER BEAM SWEEP -->
+      <rect class="laser" x="2" y="5" width="196" height="10" fill="url(#laserBeam)"/>
     </g>
 
-    <!-- LASER SCANNER BEAM SWEEP -->
-    <rect class="laser" x="2" y="5" width="196" height="12" fill="url(#laserBeam)"/>
+    <!-- BOTTOM DOCK BAR -->
+    <rect x="4" y="172" width="192" height="58" rx="5" fill="#050918" fill-opacity="0.85"/>
+    <line x1="8" y1="172" x2="192" y2="172" stroke="#00f0ff" stroke-width="0.7" stroke-opacity="0.45"/>
 
     <!-- BIOMETRIC CHIP -->
-    <rect class="chip" x="15" y="180" width="50" height="38" rx="4" fill="#181308" stroke="#ffe600" stroke-width="1.4"/>
-    <path d="M 28 180 V 218 M 40 180 V 218 M 15 192 H 65 M 15 204 H 65" stroke="#ffe600" stroke-width="0.8" opacity="0.7"/>
+    <rect class="chip" x="15" y="182" width="50" height="38" rx="4" fill="#181308" stroke="#ffe600" stroke-width="1.4"/>
+    <path d="M 28 182 V 220 M 40 182 V 220 M 15 194 H 65 M 15 206 H 65" stroke="#ffe600" stroke-width="0.8" opacity="0.7"/>
 
     <!-- SECURITY WATERMARK -->
-    <text x="185" y="205" class="mono" font-size="10" fill="#00ff66" text-anchor="end" font-weight="700">CHIP: OK</text>
+    <text x="185" y="198" class="mono" font-size="9.5" fill="#00ff66" text-anchor="end" font-weight="700">CHIP: OK</text>
+    <text x="185" y="213" class="mono" font-size="8" fill="#7b82aa" text-anchor="end">BIO-SYNC</text>
   </g>
 
   <!-- ======================================================== -->
@@ -378,7 +565,7 @@
   </g>
 
   <!-- BOTTOM TELEMETRY DOCK -->
-  <line x1="60" y1="325" x2="1220" y2="325" stroke="url(#holoBorder)" stroke-width="1" opacity="0.4"/>
+  <line x1="60" y1="325" x2="1220" y2="325" stroke="url(#appleGlassBorder)" stroke-width="1" opacity="0.4"/>
   <text x="65" y="344" class="mono" font-size="11" fill="#7b82aa">
     HOLOGRAPHIC CIPHER: ACTIVE // REFRESH FREQUENCY: 4.0 SECONDS // BIO-METRIC MATRIX SYNCED
   </text>
