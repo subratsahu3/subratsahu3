@@ -114,7 +114,7 @@
 
 <!-- QUICK RESPONSIVE COMMAND DECK LINKS -->
 <p align="center">
-  <a href="https://github.com/subratsahu3?tab=repositories" title="Browse All Repositories"><img src="https://img.shields.io/badge/Repositories-80_Open_Source-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a><!-- REPOS_BADGE -->
+  <a href="https://github.com/subratsahu3?tab=repositories" title="Browse All Repositories"><img src="https://img.shields.io/badge/Repositories-81_Open_Source-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a><!-- REPOS_BADGE -->
   <a href="https://subratsahu3.github.io/#projects" title="View Featured Projects Deck"><img src="https://img.shields.io/badge/Projects-PyPI_SpecLab_%26_AI-0284c7?style=for-the-badge&logo=pypi&logoColor=white" alt="Projects"/></a>
   <a href="#-about-me-the-awakened-mastermind" title="Jump to Sovereign Bio"><img src="https://img.shields.io/badge/About_Me-Class_S_Dossier-6d28d9?style=for-the-badge&logo=aboutdotme&logoColor=white" alt="About Me"/></a>
   <a href="https://subratsahu3.github.io/#clearance-ledger" title="Inspect Links, Clearance ID &amp; Network Ledger"><img src="https://img.shields.io/badge/View_Clearance_ID-%26_Network_Ledger-dc2626?style=for-the-badge&logo=shield&logoColor=white" alt="View Clearance ID &amp; Network Ledger"/></a>
@@ -391,7 +391,7 @@ python -m speclab.gui
 
 <br/><br/>
 
-<a href="https://github.com/subratsahu3?tab=repositories"><b>⚡ → VIEW ALL 80 REPOSITORIES IN THE DATABASE</b></a><!-- REPOS_FOOTER -->
+<a href="https://github.com/subratsahu3?tab=repositories"><b>⚡ → VIEW ALL 81 REPOSITORIES IN THE DATABASE</b></a><!-- REPOS_FOOTER -->
 
 </div>
 
