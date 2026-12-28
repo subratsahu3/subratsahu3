@@ -258,6 +258,8 @@ WHERE status = 'PRODUCTION_READY';
 | [**`qmpemba-paper`**](https://github.com/subratsahu3/qmpemba-paper) | `Python / SciPy` | ⭐⭐⭐⭐⭐ | [Read Preprint PDF](https://subratsahu.me/papers/qmpemba/) | [📜 Zenodo DOI](https://doi.org/10.5281/zenodo.25453598) |
 | [**`gibbsswarm-paper`**](https://github.com/subratsahu3/gibbsswarm-paper) | `Python / SciPy` | ⭐⭐⭐⭐⭐ | [Read Preprint PDF](https://subratsahu.me/papers/gibbsswarm/) | [📜 Zenodo Record](https://zenodo.org/records/25294988) |
 | [**`creative-project-rag`**](https://github.com/subratsahu3/creative-project-rag) | `Python (Zero-Deps)` | ⭐⭐⭐⭐ | [Run Hybrid RAG](https://github.com/subratsahu3/creative-project-rag) | [🧠 Local IDE UI](https://github.com/subratsahu3/creative-project-rag) |
+| [**`morpho-loop`**](https://github.com/subratsahu3/morpho-loop) | `HTML5 / Python / ESP32-S3` | ⭐⭐⭐⭐⭐ | [Launch Swarm Soft Robot](https://subratsahu3.github.io/morpho-loop/) | [![CI](https://github.com/subratsahu3/morpho-loop/actions/workflows/verify.yml/badge.svg)](https://github.com/subratsahu3/morpho-loop/actions/workflows/verify.yml) |
+| [**`ergo-engine`**](https://github.com/subratsahu3/ergo-engine) | `WebGL GLSL / 3D GR / Python` | ⭐⭐⭐⭐⭐ | [Launch 3D Kerr Black Hole](https://subratsahu3.github.io/ergo-engine/) | [![CI](https://github.com/subratsahu3/ergo-engine/actions/workflows/verify.yml/badge.svg)](https://github.com/subratsahu3/ergo-engine/actions/workflows/verify.yml) |
 
 <br/>
 
