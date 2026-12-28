@@ -19,6 +19,7 @@
   <a href="https://www.semanticscholar.org/author/Subrat-Sahu/2603849269" title="Subrat Sahu on Semantic Scholar"><img src="https://img.shields.io/badge/Semantic_Scholar-Author_2603849269-1857B6?style=for-the-badge&logo=semanticscholar&logoColor=white" alt="Semantic Scholar Subrat Sahu"/></a>
   <a href="https://dev.to/subratsahu3" title="Follow Subrat Sahu on DEV Community"><img src="https://img.shields.io/badge/DEV.to-Articles_%40subratsahu3-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV Community Profile"/></a>
   <a href="https://www.linkedin.com/in/subratsahu3" title="Connect with Subrat Sahu on LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-Subrat_Sahu-05050A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn Subrat Sahu"/></a>
+  <a href="https://www.freelancer.com/u/subratsahu3" title="Hire Subrat Sahu on Freelancer"><img src="https://img.shields.io/badge/Freelancer-subratsahu3-05050A?style=for-the-badge&logo=freelancer&logoColor=29B2FE" alt="Freelancer Subrat Sahu"/></a>
   <a href="https://subratsahu.me/Subrat_Sahu_Resume.pdf" title="View Resume (PDF)"><img src="https://img.shields.io/badge/Resume-ATS_PDF-05050A?style=for-the-badge&logo=adobeacrobatreader&logoColor=FF4D2A" alt="Subrat Sahu Resume"/></a>
   <a href="mailto:subratsahu195@gmail.com" title="Email Subrat Sahu"><img src="https://img.shields.io/badge/Email-Contact-05050A?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email"/></a>
   <a href="https://subratsahu.me/" title="Profile Visits"><img src="https://komarev.com/ghpvc/?username=subratsahu3&color=FF4D2A&style=for-the-badge&label=VIEWS" alt="Profile Views"/></a>
@@ -433,7 +434,8 @@ python -m speclab.gui
 <a href="https://github.com/subratsahu3"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="https://pypi.org/project/speclab-spectrum-analyzer/"><img src="https://img.shields.io/badge/PyPI-3775A9?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI"/></a>
 <a href="mailto:subratsahu195@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://linkedin.com/in/subratsahu3"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/subratsahu3"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.freelancer.com/u/subratsahu3"><img src="https://img.shields.io/badge/Freelancer-29B2FE?style=for-the-badge&logo=freelancer&logoColor=white" alt="Freelancer"/></a>
 
 <br/><br/>
 
