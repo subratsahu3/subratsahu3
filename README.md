@@ -1,17 +1,17 @@
 <div align="center">
 
 <!-- KEPT HEADER PORTION: EDITORIAL NOIR PROFILE + SEARCH SEO H1 + PILL BAR -->
-<a href="https://subratsahu3.github.io/" title="Launch Subrat Sahu Interactive Liquid-Glass Portfolio">
+<a href="https://subratsahu.me/" title="Launch Subrat Sahu Interactive Liquid-Glass Portfolio">
   <img src="./assets/cards/hero_noir.svg" alt="Subrat Sahu (subratsahu3) — AI Systems Architect &amp; PyPI Maintainer" width="100%"/>
 </a>
 
-<h1>Subrat Sahu (<a href="https://subratsahu3.github.io/">subratsahu3</a>) — AI Systems Architect &amp; Open-Source Python Developer</h1>
+<h1>Subrat Sahu (<a href="https://subratsahu.me/">subratsahu3</a>) — AI Systems Architect &amp; Open-Source Python Developer</h1>
 
 <p align="center">
-  <a href="https://subratsahu3.github.io/" title="Launch Live Liquid-Glass Portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-LIVE_WORKSTATION-FF4D2A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Subrat Sahu Official Portfolio"/></a>
-  <a href="https://subratsahu3.github.io/systems/" title="Explore 10 Systems Lab"><img src="https://img.shields.io/badge/SYSTEMS_LAB-10_ENGINES-05050A?style=for-the-badge&logo=vercel&logoColor=00F0FF" alt="10 Neural Systems Lab"/></a>
+  <a href="https://subratsahu.me/" title="Launch Live Liquid-Glass Portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-LIVE_WORKSTATION-FF4D2A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Subrat Sahu Official Portfolio"/></a>
+  <a href="https://subratsahu.me/systems/" title="Explore 10 Systems Lab"><img src="https://img.shields.io/badge/SYSTEMS_LAB-10_ENGINES-05050A?style=for-the-badge&logo=vercel&logoColor=00F0FF" alt="10 Neural Systems Lab"/></a>
   <a href="https://pypi.org/project/speclab-spectrum-analyzer/" title="SpecLab on PyPI"><img src="https://img.shields.io/badge/PyPI-SpecLab_v0.2.0-05050A?style=for-the-badge&logo=pypi&logoColor=00F0FF" alt="SpecLab PyPI"/></a>
-  <a href="https://subratsahu3.github.io/papers/" title="Read Frontier Science Research Paper (2026)"><img src="https://img.shields.io/badge/Research_Paper-Preprint_PDF-7c3aed?style=for-the-badge&logo=arxiv&logoColor=white" alt="Research Paper Preprint"/></a>
+  <a href="https://subratsahu.me/papers/" title="Read Frontier Science Research Paper (2026)"><img src="https://img.shields.io/badge/Research_Paper-Preprint_PDF-7c3aed?style=for-the-badge&logo=arxiv&logoColor=white" alt="Research Paper Preprint"/></a>
   <a href="https://doi.org/10.5281/zenodo.25453598" title="Quantum Mpemba Effect Preprint (DOI: 10.5281/zenodo.25453598)"><img src="https://img.shields.io/badge/Zenodo_Q--Mpemba-10.5281%2Fzenodo.25453598-7c3aed?style=for-the-badge&logo=zenodo&logoColor=white" alt="Zenodo DOI 10.5281/zenodo.25453598"/></a>
   <a href="https://doi.org/10.5281/zenodo.25093272" title="Official Zenodo Record (DOI: 10.5281/zenodo.25093272)"><img src="https://img.shields.io/badge/Zenodo_DOI-10.5281%2Fzenodo.25093272-0284c7?style=for-the-badge&logo=zenodo&logoColor=white" alt="Zenodo DOI 10.5281/zenodo.25093272"/></a>
   <a href="https://orcid.org/0009-0003-4409-1389" title="ORCID Researcher Record: 0009-0003-4409-1389"><img src="https://img.shields.io/badge/ORCID-0009--0003--4409--1389-A6CE39?style=for-the-badge&logo=orcid&logoColor=111111" alt="ORCID 0009-0003-4409-1389"/></a>
@@ -19,9 +19,9 @@
   <a href="https://www.semanticscholar.org/author/Subrat-Sahu/2603849269" title="Subrat Sahu on Semantic Scholar"><img src="https://img.shields.io/badge/Semantic_Scholar-Author_2603849269-1857B6?style=for-the-badge&logo=semanticscholar&logoColor=white" alt="Semantic Scholar Subrat Sahu"/></a>
   <a href="https://dev.to/subratsahu3" title="Follow Subrat Sahu on DEV Community"><img src="https://img.shields.io/badge/DEV.to-Articles_%40subratsahu3-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV Community Profile"/></a>
   <a href="https://www.linkedin.com/in/subratsahu3" title="Connect with Subrat Sahu on LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-Subrat_Sahu-05050A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn Subrat Sahu"/></a>
-  <a href="https://subratsahu3.github.io/Subrat_Sahu_Resume.pdf" title="View Resume (PDF)"><img src="https://img.shields.io/badge/Resume-ATS_PDF-05050A?style=for-the-badge&logo=adobeacrobatreader&logoColor=FF4D2A" alt="Subrat Sahu Resume"/></a>
+  <a href="https://subratsahu.me/Subrat_Sahu_Resume.pdf" title="View Resume (PDF)"><img src="https://img.shields.io/badge/Resume-ATS_PDF-05050A?style=for-the-badge&logo=adobeacrobatreader&logoColor=FF4D2A" alt="Subrat Sahu Resume"/></a>
   <a href="mailto:subratsahu195@gmail.com" title="Email Subrat Sahu"><img src="https://img.shields.io/badge/Email-Contact-05050A?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email"/></a>
-  <a href="https://subratsahu3.github.io/" title="Profile Visits"><img src="https://komarev.com/ghpvc/?username=subratsahu3&color=FF4D2A&style=for-the-badge&label=VIEWS" alt="Profile Views"/></a>
+  <a href="https://subratsahu.me/" title="Profile Visits"><img src="https://komarev.com/ghpvc/?username=subratsahu3&color=FF4D2A&style=for-the-badge&label=VIEWS" alt="Profile Views"/></a>
 </p>
 
 <p align="center">
@@ -34,7 +34,7 @@
 </p>
 
 <!-- KEPT SECTION 03: BLEACH x NARUTO x SAMURAI LIVE VFX ENGINE -->
-<a href="https://subratsahu3.github.io/#workstation" title="Launch 20-Character Bleach &amp; Naruto Live Animations">
+<a href="https://subratsahu.me/#workstation" title="Launch 20-Character Bleach &amp; Naruto Live Animations">
   <img src="./assets/cards/anime_showcase.svg" alt="Bleach Bankai and Naruto Shinobi Live VFX Engine" width="100%"/>
 </a>
 
@@ -77,7 +77,7 @@
 
 <!-- SYSTEM NOTIFICATION HUD CARD (CLICKABLE) -->
 <div align="center">
-  <a href="https://subratsahu3.github.io" title="Launch Neural Deck v3.0 Portfolio">
+  <a href="https://subratsahu.me" title="Launch Neural Deck v3.0 Portfolio">
     <img src="./assets/cards/hero.svg" alt="System Window: Subrat Sahu Awakened" width="100%"/>
   </a>
 </div>
@@ -107,7 +107,7 @@
 > *"Admiration is the emotion furthest from understanding." — Sōsuke Aizen*
 
 <!-- SEPARATE ANIMATED AIZEN COMMAND PANEL (CLICKABLE PORTAL) -->
-<a href="https://subratsahu3.github.io/#aizen-nexus" title="Open Interactive Aizen Sovereign Command Deck on Live Portfolio">
+<a href="https://subratsahu.me/#aizen-nexus" title="Open Interactive Aizen Sovereign Command Deck on Live Portfolio">
   <img src="./assets/cards/aizen_command_panel.svg" alt="Aizen Sovereign Command Panel — Repositories, Projects, About Me, Links" width="100%"/>
 </a>
 
@@ -116,15 +116,15 @@
 <!-- QUICK RESPONSIVE COMMAND DECK LINKS -->
 <p align="center">
   <a href="https://github.com/subratsahu3?tab=repositories" title="Browse All Repositories"><img src="https://img.shields.io/badge/Repositories-89_Open_Source-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a><!-- REPOS_BADGE -->
-  <a href="https://subratsahu3.github.io/#projects" title="View Featured Projects Deck"><img src="https://img.shields.io/badge/Projects-PyPI_SpecLab_%26_AI-0284c7?style=for-the-badge&logo=pypi&logoColor=white" alt="Projects"/></a>
+  <a href="https://subratsahu.me/#projects" title="View Featured Projects Deck"><img src="https://img.shields.io/badge/Projects-PyPI_SpecLab_%26_AI-0284c7?style=for-the-badge&logo=pypi&logoColor=white" alt="Projects"/></a>
   <a href="#-about-me-the-awakened-mastermind" title="Jump to Sovereign Bio"><img src="https://img.shields.io/badge/About_Me-Class_S_Dossier-6d28d9?style=for-the-badge&logo=aboutdotme&logoColor=white" alt="About Me"/></a>
-  <a href="https://subratsahu3.github.io/#clearance-ledger" title="Inspect Links, Clearance ID &amp; Network Ledger"><img src="https://img.shields.io/badge/View_Clearance_ID-%26_Network_Ledger-dc2626?style=for-the-badge&logo=shield&logoColor=white" alt="View Clearance ID &amp; Network Ledger"/></a>
+  <a href="https://subratsahu.me/#clearance-ledger" title="Inspect Links, Clearance ID &amp; Network Ledger"><img src="https://img.shields.io/badge/View_Clearance_ID-%26_Network_Ledger-dc2626?style=for-the-badge&logo=shield&logoColor=white" alt="View Clearance ID &amp; Network Ledger"/></a>
 </p>
 
 <br/>
 
 <!-- DUAL-FLAME CYBER BANNER: VIEW CLEARANCE ID & NETWORK LEDGER -->
-<a href="https://subratsahu3.github.io/#clearance-ledger" title="View Clearance ID &amp; Live Network Ledger">
+<a href="https://subratsahu.me/#clearance-ledger" title="View Clearance ID &amp; Live Network Ledger">
   <img src="./assets/cards/clearance_ledger.svg" alt="Dual Flame Cyber Banner — View Clearance ID &amp; Network Ledger" width="100%"/>
 </a>
 
@@ -177,7 +177,7 @@
 ### `[ CLOUD CITADEL & DEVOPS // AKIBA INFRASTRUCTURE ]`
 <p align="center">
   <a href="https://github.com/subratsahu3" title="Containerized Workloads"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/></a>
-  <a href="https://subratsahu3.github.io" title="Cloud Deployments"><img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" alt="Railway"/></a>
+  <a href="https://subratsahu.me" title="Cloud Deployments"><img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" alt="Railway"/></a>
   <a href="https://github.com/subratsahu3" title="Linux Environments"><img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/></a>
   <a href="https://github.com/subratsahu3" title="Git Version Control"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/></a>
   <a href="https://github.com/subratsahu3/subratsahu3/actions" title="Automated GitHub Actions CI/CD"><img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/></a>
@@ -251,11 +251,11 @@ WHERE status = 'PRODUCTION_READY';
 | :--- | :--- | :--- | :--- | :--- |
 | [**`SpecLab-Spectrum-Analyzer`**](https://github.com/subratsahu3/SpecLab-Spectrum-Analyzer) | `Python 3.12` | ⭐⭐⭐⭐⭐ | [`pip install speclab-spectrum-analyzer`](https://pypi.org/project/speclab-spectrum-analyzer/) | [📦 PyPI Package](https://pypi.org/project/speclab-spectrum-analyzer/) |
 | [**`agentops-platform`**](https://github.com/subratsahu3/agentops-platform) | `TypeScript / Python` | ⭐⭐⭐⭐ | [View Agent Tracing](https://github.com/subratsahu3/agentops-platform) | [⚙️ GitHub Suite](https://github.com/subratsahu3/agentops-platform) |
-| [**`subratsahu3.github.io`**](https://github.com/subratsahu3/subratsahu3.github.io) | `HTML5 / Three.js` | ⭐⭐⭐⭐ | [Launch Neural Deck](https://subratsahu3.github.io) | [🌐 GitHub Pages](https://subratsahu3.github.io) |
+| [**`subratsahu3.github.io`**](https://github.com/subratsahu3/subratsahu3.github.io) | `HTML5 / Three.js` | ⭐⭐⭐⭐ | [Launch Neural Deck](https://subratsahu.me) | [🌐 GitHub Pages](https://subratsahu.me) |
 | [**`isomorph`**](https://github.com/subratsahu3/isomorph) | `TypeScript` | ⭐⭐⭐ | [Explore Mesh Logic](https://github.com/subratsahu3/isomorph) | [⚡ Distributed Core](https://github.com/subratsahu3/isomorph) |
 | [**`phantasm-mesh`**](https://github.com/subratsahu3/phantasm-mesh) | `Python / C++` | ⭐⭐⭐ | [Inspect P2P Protocols](https://github.com/subratsahu3/phantasm-mesh) | [🕸️ Mesh Topology](https://github.com/subratsahu3/phantasm-mesh) |
-| [**`qmpemba-paper`**](https://github.com/subratsahu3/qmpemba-paper) | `Python / SciPy` | ⭐⭐⭐⭐⭐ | [Read Preprint PDF](https://subratsahu3.github.io/papers/qmpemba/) | [📜 Zenodo DOI](https://doi.org/10.5281/zenodo.25453598) |
-| [**`gibbsswarm-paper`**](https://github.com/subratsahu3/gibbsswarm-paper) | `Python / SciPy` | ⭐⭐⭐⭐⭐ | [Read Preprint PDF](https://subratsahu3.github.io/papers/gibbsswarm/) | [📜 Zenodo Record](https://zenodo.org/records/25294988) |
+| [**`qmpemba-paper`**](https://github.com/subratsahu3/qmpemba-paper) | `Python / SciPy` | ⭐⭐⭐⭐⭐ | [Read Preprint PDF](https://subratsahu.me/papers/qmpemba/) | [📜 Zenodo DOI](https://doi.org/10.5281/zenodo.25453598) |
+| [**`gibbsswarm-paper`**](https://github.com/subratsahu3/gibbsswarm-paper) | `Python / SciPy` | ⭐⭐⭐⭐⭐ | [Read Preprint PDF](https://subratsahu.me/papers/gibbsswarm/) | [📜 Zenodo Record](https://zenodo.org/records/25294988) |
 | [**`creative-project-rag`**](https://github.com/subratsahu3/creative-project-rag) | `Python (Zero-Deps)` | ⭐⭐⭐⭐ | [Run Hybrid RAG](https://github.com/subratsahu3/creative-project-rag) | [🧠 Local IDE UI](https://github.com/subratsahu3/creative-project-rag) |
 
 <br/>
@@ -292,7 +292,7 @@ python -m speclab.gui
 - [x] **QUEST 2 (The Villain in Mask)**: Establish autonomous multi-agent orchestration runtime with distributed telemetry.
   - *Result*: [**`agentops-platform`**](https://github.com/subratsahu3/agentops-platform) deployed with asynchronous trace logging.
 - [x] **QUEST 3 (Neural Deck Pioneer)**: Build 3D cyber-aesthetic interface with real-time web audio and interactive terminal.
-  - *Result*: [**`subratsahu3.github.io`**](https://subratsahu3.github.io) deployed on custom domain with zero latency.
+  - *Result*: [**`subratsahu3.github.io`**](https://subratsahu.me) deployed on custom domain with zero latency.
 - [x] **QUEST 4 (Distributed Scribe)**: Architect peer-to-peer mesh synchronization with state reconciliation.
   - *Result*: [**`isomorph`**](https://github.com/subratsahu3/isomorph) and [**`phantasm-mesh`**](https://github.com/subratsahu3/phantasm-mesh) active.
 - [ ] **QUEST 5 (10 Billion % Ascension)**: Continuous expansion of scientific AI models, multivariant spectroscopy, and zero-defect agentic workflows.
@@ -386,7 +386,7 @@ python -m speclab.gui
 
 <br/><br/>
 
-<a href="https://subratsahu3.github.io" title="Launch NEURAL DECK v3.0 Portfolio">
+<a href="https://subratsahu.me" title="Launch NEURAL DECK v3.0 Portfolio">
   <img src="./assets/cards/missions/portfolio.svg" alt="NEURAL DECK v3.0 Portfolio" width="100%"/>
 </a>
 
@@ -403,14 +403,14 @@ python -m speclab.gui
 <div align="center">
 
 <!-- ANIMATION: LO-FI BALCONY CODER UNDER NIGHT SKY (CLICKABLE) -->
-<a href="https://subratsahu3.github.io" title="Visit Subrat Sahu Live Workspace">
+<a href="https://subratsahu.me" title="Visit Subrat Sahu Live Workspace">
   <img src="./assets/gifs/girl.gif" alt="Lo-fi coder on balcony at night" width="100%"/>
 </a>
 
 <br/><br/>
 
 <!-- OPERATOR DOSSIER CARD (CLICKABLE) -->
-<a href="https://subratsahu3.github.io" title="Inspect Full Dossier &amp; Credentials">
+<a href="https://subratsahu.me" title="Inspect Full Dossier &amp; Credentials">
   <img src="./assets/cards/profile.svg" alt="Operator Dossier &amp; Scico Philosophy" width="100%"/>
 </a>
 
@@ -429,7 +429,7 @@ python -m speclab.gui
 
 <br/><br/>
 
-<a href="https://subratsahu3.github.io"><img src="https://img.shields.io/badge/Portfolio-00f0ff?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Website"/></a>
+<a href="https://subratsahu.me"><img src="https://img.shields.io/badge/Portfolio-00f0ff?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Website"/></a>
 <a href="https://github.com/subratsahu3"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="https://pypi.org/project/speclab-spectrum-analyzer/"><img src="https://img.shields.io/badge/PyPI-3775A9?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI"/></a>
 <a href="mailto:subratsahu195@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
